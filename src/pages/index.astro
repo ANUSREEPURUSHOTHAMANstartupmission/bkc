@@ -1,0 +1,231 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Countdown from "../components/Countdown.svelte";
+import Navbar from "../components/Navbar.astro";
+import Navbarbottom from "../components/Navbar.svelte";
+
+import Tracks from "../components/Tracks.astro";
+import Why from "../components/Why.astro";
+import Whyget from "../components/Whyget.astro";
+
+---
+<Layout>
+<Navbarbottom client:load></Navbarbottom>
+
+<div class="page-wrapper">
+    <!-- Preloader -->
+    <div class="loader-wrap">
+        <div class="preloader"><div class="preloader-close">Preloader Close</div></div>
+        <div class="layer layer-one"><span class="overlay"></span></div>
+        <div class="layer layer-two"><span class="overlay"></span></div>        
+        <div class="layer layer-three"><span class="overlay"></span></div>        
+    </div>
+
+
+    <!-- Banner Section -->
+    <section class="banner-section">
+		<div class="banner-carousel theme_carousel owl-theme owl-carousel" data-options='{"loop": true, "margin": 0, "autoheight":true, "lazyload":true, "nav": true, "dots": true, "autoplay": true, "autoplayTimeout": 6000, "smartSpeed": 300, "responsive":{ "0" :{ "items": "1" }, "768" :{ "items" : "1" } , "1000":{ "items" : "1" }}}'>
+			<!-- Slide Item -->
+			<div class="slide-item">
+				<div class="image-layer lazy-image" data-bg="url('/img/1.jpg')"></div>
+
+				<div class="auto-container">
+					<div class="content-box">
+                        <h3>തിരികെ</h3>
+						<h2 class=" leading-loose"><span>Back to</span> Kerala <span><br>Campaign</span></h2>
+						<div class="text flex items-start max-w-4xl">Kerala has consistently produced high-quality technology professionals who have migrated across India and abroad in search of better opportunities. With the state now witnessing accelerated growth in the knowledge ecosystem and increasing interest from global capability centres (GCCs) to explore Kerala as a viable destination, there is a need to showcase not just the availability of fresher talent but also the presence of experienced professionals. </div>
+						<div class="btn-box">
+                            <a href="#" class="theme-btn btn-style-two"><span class="btn-title">Learn More</span></a>
+                        </div>
+					</div>
+				</div>
+			</div>
+		</div>
+    </section>
+    <!--End Banner Section -->
+
+    
+    <!-- About Section -->
+    <section class="about-section pt-24">
+        <div class="auto-container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="image-wrapper">
+                        <div class="image-one">
+                            <img class="lazy-image owl-lazy" src="/img/bkc.svg" data-src="/img/bkc.svg" alt="">
+                        </div>
+                      
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="content-box">
+                        <div class="sec-title">
+                            <div class="sub-title">Problem Statement</div>
+                            <div class="text">
+Talent availability is a crucial factor for companies setting up GCCs, Startups,  as well as for companies considering expansion plans. While Kerala can guarantee an abundant pool of fresher talent, a lack of visibility on the lateral and leadership talent pool makes investors hesitant and raises concerns for companies evaluating Kerala as a destination: 
+                            </div>
+                            <div class="pt-4">
+                                “How do we secure experienced talent if we set up operations here?” The challenge is: How do we provide confidence to new entrants and existing investors about the availability of experienced professionals in Kerala?
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section">
+        <div class="auto-container">
+            <div class="wrapper-box">
+                <div class="left-column">
+                    <div class="services-content">
+                        <div class="sec-title light">
+                            <div class="sub-title">Objective</div>
+                            <p class="text-white">
+                                The Return to Kerala campaign seeks to create a structured database of knowldge professionals originally from Kerala who are open to returning if suitable opportunities arise. This database will:
+                            </p>
+                        </div>
+                        <div class="flex flex-col gap-6 items-start">
+                            <div class="wow fadeInUp flex gap-6  items-center justify-center my-auto "  data-wow-delay="200ms" data-wow-duration="1200ms">
+                                <div class="icon bg-white rounded-full p-4 flex items-center justify-center"><img src="assets/images/icons/icon-3.png" class="w-8" alt=""></div>
+                                <div class="text flex flex-col items-center justify-center my-auto text-white text-lg">
+                                    Serve as a reference point for prospective investors and GCCs. 
+                                </div>
+                            </div>
+                            <div class="wow fadeInUp flex gap-6  items-center justify-center my-auto "  data-wow-delay="200ms" data-wow-duration="1200ms">
+                                <div class="icon bg-white rounded-full p-4 flex items-center justify-center"><img src="assets/images/icons/icon-4.png" class="w-8"  alt=""></div>
+                                <div class="text flex flex-col items-center justify-center my-auto text-white text-lg">
+                                    Highlight the availability of experienced professionals across domains and levels.
+                                </div>
+                            </div>
+                            <div class="wow fadeInUp flex gap-6  items-center justify-center my-auto "  data-wow-delay="200ms" data-wow-duration="1200ms">
+                                <div class="icon bg-white rounded-full p-4 flex items-center justify-center"><img src="assets/images/icons/icon-5.png" class="w-10"  alt=""></div>
+                                <div class="text flex flex-col items-center justify-center my-auto text-white text-lg">
+                                    Bridge the information gap between companies looking for talent and professionals willing to return.
+                                </div>
+                            </div>
+                            <div class="wow fadeInUp flex gap-6  items-center justify-center my-auto " data-wow-delay="200ms" data-wow-duration="1200ms">
+                                <div class="icon bg-white rounded-full p-4 flex items-center justify-center"><img src="assets/images/icons/icon-5.png" class="w-10"  alt=""></div>
+                                <div class="text flex flex-col items-center justify-center my-auto text-white text-lg ">
+                                    Send a strong messaging to malayalis across the world that Kerala is inviting them back to their  homeland
+                                </div>
+                            </div>
+                        </div>
+                    </div>                        
+                </div>
+                <div class="right-column">
+                    <!-- Fact Counter -->
+                    <div class="fact-counter">
+                        <div class="border-box">
+                            <div class="border_top"></div>
+                            <div class="border_bottom"></div>
+                            <div class="border_middile"></div>
+                        </div>
+                        <div class="row">
+
+                            <!--Column-->
+                            <div class="column counter-column col-md-6">
+                                <div class="inner wow fadeInLeft" data-wow-delay="0ms" data-wow-duration="1500ms">
+                                    <div class="content">
+                                        <div class="icon"><img src="assets/images/icons/icon-6.png" alt=""></div>
+                                        <div class="count-outer count-box">
+                                            <span class="count-text" data-speed="3000" data-stop="90">0</span><span>%</span>
+                                        </div>
+                                        <div class="counter-title">Business Monitoring</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!--Column-->
+                            <div class="column counter-column col-md-6">
+                                <div class="inner wow fadeInLeft" data-wow-delay="300ms" data-wow-duration="1500ms">
+                                    <div class="content">
+                                        <div class="icon"><img src="assets/images/icons/icon-7.png" alt=""></div>
+                                        <div class="count-outer count-box">
+                                            <span class="count-text" data-speed="3000" data-stop="71">0</span><span>%</span>
+                                        </div>
+                                        <div class="counter-title">Business Growth</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!--Column-->
+                            <div class="column counter-column col-md-6">
+                                <div class="inner wow fadeInLeft" data-wow-delay="600ms" data-wow-duration="1500ms">
+                                    <div class="content">
+                                        <div class="icon"><img src="assets/images/icons/icon-8.png" alt=""></div>
+                                        <div class="count-outer count-box">
+                                            <span class="count-text" data-speed="3000" data-stop="33">0</span><span>%</span>
+                                        </div>
+                                        <div class="counter-title">Financial Plan</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!--Column-->
+                            <div class="column counter-column col-md-6">
+                                <div class="inner wow fadeInLeft" data-wow-delay="900ms" data-wow-duration="1500ms">
+                                    <div class="content">
+                                        <div class="icon"><img src="assets/images/icons/icon-9.png" alt=""></div>
+                                        <div class="count-outer count-box">
+                                            <span class="count-text" data-speed="3000" data-stop="42">0</span><span>%</span>
+                                        </div>
+                                        <div class="counter-title">Finance Consulting</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!--Column-->
+                            <div class="column counter-column col-md-6">
+                                <div class="inner wow fadeInLeft" data-wow-delay="600ms" data-wow-duration="1500ms">
+                                    <div class="content">
+                                        <div class="icon"><img src="assets/images/icons/icon-10.png" alt=""></div>
+                                        <div class="count-outer count-box">
+                                            <span class="count-text" data-speed="3000" data-stop="69">0</span><span>%</span>
+                                        </div>
+                                        <div class="counter-title">Data Analysis</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!--Column-->
+                            <div class="column counter-column col-md-6">
+                                <div class="inner wow fadeInLeft" data-wow-delay="900ms" data-wow-duration="1500ms">
+                                    <div class="content">
+                                        <div class="icon"><img src="assets/images/icons/icon-11.png" alt=""></div>
+                                        <div class="count-outer count-box">
+                                            <span class="count-text" data-speed="3000" data-stop="10">0</span><span>%</span>
+                                        </div>
+                                        <div class="counter-title">business Strategy</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+	<!-- Main Footer -->
+    <footer class="main-footer">
+    	
+		<!-- Footer Bottom -->
+		<div class="auto-container">				
+            <div class="footer-bottom">
+            	<div class="copyright">Copyrights 2025 <a href="https://startupmission.kerala.gov.in/" target="_blank">Kerala Startup Mission</a></div>
+			</div>
+		</div>
+	</footer>
+	
+</div>
+<!--End pagewrapper-->
+
+<!--Scroll to top-->
+<div class="scroll-to-top scroll-to-target" data-target="html"><span class="fal fa-arrow-circle-up"></span></div>
+
+</Layout>
